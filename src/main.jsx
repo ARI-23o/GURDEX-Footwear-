@@ -31,6 +31,7 @@ const CONFIG = {
   officeAddress: 'Flat No. 902, Vasai One Realty, Bldg. No. 2, Ambadi Road, Diwanman, Vasai West, Palghar, Maharashtra – 401202, India.',
   officeMapUrl: 'https://maps.app.goo.gl/Xb6EA651zJ1R7bmK8?g_st=i&utm_campaign=ac-im',
   cin: 'U15201MR2026PTC481287',
+  gstin: '27AANCG4656Q1ZO',
   regNumber: '481287',
   roc: 'Registrar of Companies (RoC-Mumbai II), Maharashtra, India',
   incorpDate: '29 September 2026',
@@ -182,6 +183,46 @@ const productData = [
     img: '/images/cat2.webp',
     desc: 'Superior comfort for longer work hours with advanced multi-layer memory foam that moulds to the foot and delivers maximum joint impact relief.',
     features: ['Multi-Layer PU Memory Foam', 'Custom Foot-Contour Moulding', 'Maximum Impact & Joint Relief', 'Anti-Microbial Breathable Fabric Top'],
+  },
+  {
+    id: 'FX-703',
+    name: 'FORGEX Bubble-Pod PU Insole (Grey Edition)',
+    category: 'Insoles & Accessories',
+    type: 'Acupressure Insole',
+    tag: 'Bubble Pod Cushion',
+    img: '/images/insole-bubble-grey.webp',
+    desc: 'High-flexibility perforated PU insole with dual-surface bubble cushion pods and raised massage nodes for enhanced airflow and all-day foot fatigue relief.',
+    features: ['Perforated Multi-Ventilation Base', 'Raised Acupressure Massage Pods', 'Ultra-Flexible Rollable PU Body', 'Reinforced Arch & Heel Support'],
+  },
+  {
+    id: 'FX-704',
+    name: 'FORGEX Bubble-Pod PU Insole (White & Orange)',
+    category: 'Insoles & Accessories',
+    type: 'Acupressure Insole',
+    tag: 'High-Vis Cushion',
+    img: '/images/insole-bubble-orange.webp',
+    desc: 'High-visibility white and safety-orange bubble-pod PU insole featuring targeted forefoot and heel grip inserts, breathable mesh top, and shock absorption.',
+    features: ['Targeted Forefoot & Heel Grip Inserts', 'Breathable Honeycomb Mesh Top', 'Perforated Airflow Channels', 'High-Rebound Shock Absorption'],
+  },
+  {
+    id: 'FX-705',
+    name: 'FORGEX Contoured Wave PU Insole (Grey Edition)',
+    category: 'Insoles & Accessories',
+    type: 'Contoured Insole',
+    tag: 'Wave Airflow Tech',
+    img: '/images/insole-wave-grey.webp',
+    desc: 'Ergonomically contoured wave-grooved PU insole with anti-slip honeycomb tread zones, arch contour ridge, and FORGEX® cushioned heel pad.',
+    features: ['Wave-Grooved Ventilation Channels', 'Anti-Slip Honeycomb Tread Zones', 'Contoured Arch Support Ridge', 'Cushioned FORGEX® Heel Pad'],
+  },
+  {
+    id: 'FX-706',
+    name: 'FORGEX Contoured Wave PU Insole (White & Orange)',
+    category: 'Insoles & Accessories',
+    type: 'Contoured Insole',
+    tag: '6-Point Comfort',
+    img: '/images/insole-wave-orange.webp',
+    desc: 'Lightweight contoured PU insole engineered for 6-point industrial comfort: lightweight build, cushioning comfort, breathability, arch support, shock absorption, and anti-slip grip.',
+    features: ['Lightweight & Breathable Perforations', 'Ergonomic Arch Support & Heel Cushion', 'High-Density Shock Absorption', 'Anti-Slip Grip Bottom Tread'],
   },
   {
     id: 'FX-801',
@@ -557,6 +598,11 @@ function CompanyProfileCard() {
         </div>
 
         <div>
+          <span className="block text-xs font-medium text-slate-400">GST Identification Number (GSTIN):</span>
+          <span className="font-bold text-emerald-400 tracking-wider mt-0.5 block font-mono text-base">{CONFIG.gstin}</span>
+        </div>
+
+        <div>
           <span className="block text-xs font-medium text-slate-400">Registration Number:</span>
           <span className="font-bold text-slate-100 mt-0.5 block font-mono">{CONFIG.regNumber}</span>
         </div>
@@ -706,9 +752,15 @@ function Footer() {
             <p className="text-sm text-slate-400 leading-relaxed mt-2">
               <strong className="text-slate-200">{CONFIG.legalName}</strong> manufactures reliable industrial safety footwear under the brand name <strong className="text-amber-400">FORGEX™</strong>.
             </p>
-            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-md bg-white/5 border border-white/10 text-xs text-slate-300">
-              <span className="text-amber-400 font-bold">CIN:</span>
-              <strong className="font-mono text-white tracking-wider">{CONFIG.cin}</strong>
+            <div className="flex flex-col gap-2">
+              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-md bg-white/5 border border-white/10 text-xs text-slate-300">
+                <span className="text-amber-400 font-bold">CIN:</span>
+                <strong className="font-mono text-white tracking-wider">{CONFIG.cin}</strong>
+              </div>
+              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-md bg-white/5 border border-white/10 text-xs text-slate-300">
+                <span className="text-emerald-400 font-bold">GSTIN:</span>
+                <strong className="font-mono text-white tracking-wider">{CONFIG.gstin}</strong>
+              </div>
             </div>
           </div>
 
@@ -825,7 +877,7 @@ function Footer() {
         <div className="pt-6 border-t border-slate-900 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-400 text-center md:text-left">
           <div className="flex flex-wrap items-center justify-center md:justify-start gap-x-3 gap-y-1">
             <span>
-              {CONFIG.copyright} | CIN: <strong className="text-amber-400 font-mono">{CONFIG.cin}</strong>
+              {CONFIG.copyright} | CIN: <strong className="text-amber-400 font-mono">{CONFIG.cin}</strong> | GSTIN: <strong className="text-emerald-400 font-mono">{CONFIG.gstin}</strong>
             </span>
             <span className="hidden sm:inline text-slate-700">•</span>
             <Link to="/privacy" className="text-slate-400 hover:text-amber-400 transition-colors underline-offset-2 hover:underline">
@@ -996,7 +1048,7 @@ function Home() {
               to="/products"
               className="inline-flex items-center gap-1.5 font-bold text-amber-600 hover:text-amber-700 text-sm transition-colors"
             >
-              View all 10 products <ArrowRight size={16}/>
+              View all {productData.length} products <ArrowRight size={16}/>
             </Link>
           </div>
 
@@ -1155,7 +1207,7 @@ function About() {
               </h2>
               <div className="mt-4 space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed">
                 <p>
-                  <strong>GUARDEX Footwear Private Limited</strong> (CIN: {CONFIG.cin}) is incorporated under the Companies Act, 2013, with registered headquarters in Vasai, Maharashtra.
+                  <strong>GUARDEX Footwear Private Limited</strong> (CIN: {CONFIG.cin}, GSTIN: {CONFIG.gstin}) is incorporated under the Companies Act, 2013, with registered headquarters in Vasai, Maharashtra.
                 </p>
                 <p>
                   Our primary mission is to engineer dependable, durable, and certified industrial safety footwear under the registered brand name <strong>FORGEX™</strong>.
@@ -1188,6 +1240,10 @@ function About() {
                 <div className="flex items-center justify-between pb-3 border-b border-slate-800">
                   <span className="text-slate-400">CIN</span>
                   <span className="font-mono font-bold text-white">{CONFIG.cin}</span>
+                </div>
+                <div className="flex items-center justify-between pb-3 border-b border-slate-800">
+                  <span className="text-slate-400">GSTIN</span>
+                  <span className="font-mono font-bold text-emerald-400">{CONFIG.gstin}</span>
                 </div>
                 <div className="flex items-center justify-between pb-3 border-b border-slate-800">
                   <span className="text-slate-400">Manufacturing Base</span>
@@ -2039,7 +2095,7 @@ function PrivacyPolicy() {
       <section className="py-12 sm:py-16 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8 text-sm sm:text-base text-slate-700 leading-relaxed">
           <div className="p-4 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-600">
-            <strong>Entity:</strong> {CONFIG.legalName} • <strong>Brand:</strong> {CONFIG.brand}™ • <strong>CIN:</strong> {CONFIG.cin}
+            <strong>Entity:</strong> {CONFIG.legalName} • <strong>Brand:</strong> {CONFIG.brand}™ • <strong>CIN:</strong> {CONFIG.cin} • <strong>GSTIN:</strong> {CONFIG.gstin}
           </div>
 
           <div>
@@ -2111,7 +2167,7 @@ function TermsConditions() {
       <section className="py-12 sm:py-16 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8 text-sm sm:text-base text-slate-700 leading-relaxed">
           <div className="p-4 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-600">
-            <strong>Corporate Registration:</strong> GUARDEX Footwear Private Limited • <strong>CIN:</strong> {CONFIG.cin} • <strong>Brand:</strong> {CONFIG.brand}™
+            <strong>Corporate Registration:</strong> GUARDEX Footwear Private Limited • <strong>CIN:</strong> {CONFIG.cin} • <strong>GSTIN:</strong> {CONFIG.gstin} • <strong>Brand:</strong> {CONFIG.brand}™
           </div>
 
           <div>

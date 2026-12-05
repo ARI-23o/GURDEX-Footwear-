@@ -21,10 +21,9 @@ const CONFIG = {
   whatsappNumber: '919185038002',
   primaryPhone: '+91 91850 38002',
   phones: [
-    { label: 'Factory Contact & WhatsApp', number: '+91 91850 38002', tel: '+919185038002' },
+    { label: 'Office & WhatsApp', number: '+91 91850 38002', tel: '+919185038002' },
+    { label: 'Factory (Nimesh Joshi)', number: '+91 73872 16551', tel: '+917387216551' },
     { label: 'Hirasingh', number: '+91 97652 38002', tel: '+919765238002' },
-    { label: 'Nimesh Joshi (Mobile)', number: '+91 73872 16551', tel: '+917387216551' },
-    { label: 'Nimesh Joshi (Office)', number: '+91 91850 38002', tel: '+919185038002' },
   ],
   factoryAddress: 'Gala No. 1 & 2, Survey No. 47/2, Shankheshwar Inds. Estate, Near Jain Mandir, Village Mori, Poman (Kaman Road), Tehsil Vasai, District Palghar, Maharashtra - 401208, India.',
   factoryMapUrl: 'https://maps.app.goo.gl/Y7rBsEDcE7eh2SK48',
@@ -839,11 +838,11 @@ function Footer() {
               <div className="flex items-start gap-2.5">
                 <Phone size={15} className="text-amber-400 shrink-0 mt-0.5"/>
                 <div>
-                  <span className="text-slate-300 font-semibold">Factory / WhatsApp: </span>
+                  <span className="text-slate-300 font-semibold">Office / WhatsApp: </span>
                   <a href="tel:+919185038002" className="text-white font-bold hover:underline">+91 91850 38002</a>
                   <br/>
-                  <span className="text-slate-400 font-normal">Office Desk: </span>
-                  <a href="tel:+919185038002" className="text-slate-300 hover:underline">+91 91850 38002</a>
+                  <span className="text-slate-400 font-normal">Factory (Nimesh Joshi): </span>
+                  <a href="tel:+917387216551" className="text-slate-300 hover:underline">+91 73872 16551</a>
                 </div>
               </div>
 
@@ -1678,10 +1677,10 @@ function Contact() {
                     📍 Open Factory Google Maps <ExternalLink size={14}/>
                   </a>
                   <a
-                    href="tel:+919185038002"
+                    href="tel:+917387216551"
                     className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-50 text-xs font-semibold"
                   >
-                    <Phone size={14}/> +91 91850 38002
+                    <Phone size={14}/> +91 73872 16551 (Nimesh Joshi)
                   </a>
                 </div>
               </div>

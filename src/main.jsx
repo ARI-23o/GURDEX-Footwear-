@@ -24,7 +24,7 @@ const CONFIG = {
     { label: 'Factory Contact & WhatsApp', number: '+91 91850 38002', tel: '+919185038002' },
     { label: 'Hirasingh', number: '+91 97652 38002', tel: '+919765238002' },
     { label: 'Nimesh Joshi (Mobile)', number: '+91 73872 16551', tel: '+917387216551' },
-    { label: 'Nimesh Joshi (Office)', number: '+91 79-7245 8345', tel: '+917972458345' },
+    { label: 'Nimesh Joshi (Office)', number: '+91 91850 38002', tel: '+919185038002' },
   ],
   factoryAddress: 'Gala No. 1 & 2, Survey No. 47/2, Shankheshwar Inds. Estate, Near Jain Mandir, Village Mori, Poman (Kaman Road), Tehsil Vasai, District Palghar, Maharashtra - 401208, India.',
   factoryMapUrl: 'https://maps.app.goo.gl/Y7rBsEDcE7eh2SK48',
@@ -843,7 +843,7 @@ function Footer() {
                   <a href="tel:+919185038002" className="text-white font-bold hover:underline">+91 91850 38002</a>
                   <br/>
                   <span className="text-slate-400 font-normal">Office Desk: </span>
-                  <a href="tel:+917972458345" className="text-slate-300 hover:underline">+91 79-7245 8345</a>
+                  <a href="tel:+919185038002" className="text-slate-300 hover:underline">+91 91850 38002</a>
                 </div>
               </div>
 
@@ -1654,10 +1654,10 @@ function Contact() {
                     📍 Open Google Maps Directions <ExternalLink size={14}/>
                   </a>
                   <a
-                    href="tel:+917972458345"
+                    href="tel:+919185038002"
                     className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-50 text-xs font-semibold"
                   >
-                    <Phone size={14}/> +91 79-7245 8345
+                    <Phone size={14}/> +91 91850 38002
                   </a>
                 </div>
               </div>

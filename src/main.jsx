@@ -6,7 +6,7 @@ import {
   Truck, CheckCircle2, ChevronDown, HardHat, Footprints, Settings,
   ClipboardCheck, Phone, Mail, MapPin, MessageCircle, Send, Search,
   Filter, Clock3, Building2, PackageCheck, Layers3, Wrench, FlaskConical,
-  Target, Eye, Sparkles, ExternalLink, Info, Check, ChevronRight
+  Target, Eye, Sparkles, ExternalLink, Info, Check, ChevronRight, Download
 } from 'lucide-react';
 import './styles.css';
 
@@ -1423,12 +1423,21 @@ function Products() {
             </div>
           </div>
 
-          {/* Product Counter */}
-          <div className="mb-6 flex items-center justify-between text-xs sm:text-sm text-slate-500">
-            <span>Showing <strong className="text-slate-900">{filteredProducts.length}</strong> products</span>
-            {selectedCategory !== 'All' && (
-              <span>Filtered by: <strong className="text-amber-600">{selectedCategory}</strong></span>
-            )}
+          {/* Product Counter & PDF Catalogue Download */}
+          <div className="mb-6 flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm text-slate-500">
+            <div className="flex items-center gap-3">
+              <span>Showing <strong className="text-slate-900">{filteredProducts.length}</strong> products</span>
+              {selectedCategory !== 'All' && (
+                <span>• Filtered by: <strong className="text-amber-600">{selectedCategory}</strong></span>
+              )}
+            </div>
+            <a
+              href="/FORGEX-Safety-Footwear-Catalogue.pdf"
+              download="FORGEX-Safety-Footwear-Catalogue.pdf"
+              className="inline-flex items-center gap-2 bg-slate-900 hover:bg-amber-500 text-white hover:text-slate-950 font-bold px-4 py-2 rounded-xl text-xs transition-colors shadow-xs"
+            >
+              <Download size={14} /> Download Catalogue (PDF)
+            </a>
           </div>
 
           {/* Product Grid */}
